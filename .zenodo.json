@@ -1,0 +1,16 @@
+{
+  "title": "Code and data for: Reproducibility of large language models as judges of radiology report quality",
+  "upload_type": "software",
+  "description": "Analysis code, prompts, rubric, perturbation rules, per-call score tables and de-identified radiologist ratings for Park et al., Digital Health 2026.",
+  "creators": [
+    {"name": "Park, Jei Youn", "affiliation": "Seoul National University Hospital", "orcid": "0000-0001-6828-4466"},
+    {"name": "Lee, Suji", "affiliation": "Samsung Medical Center, Sungkyunkwan University School of Medicine", "orcid": "0000-0002-8770-622X"},
+    {"name": "Sim, Yongsik", "affiliation": "Samsung Medical Center, Sungkyunkwan University School of Medicine", "orcid": "0000-0003-2711-2793"},
+    {"name": "Myong, Youho", "affiliation": "Seoul National University Hospital", "orcid": "0000-0002-2469-839X"}
+  ],
+  "license": "mit",
+  "keywords": ["large language models", "LLM-as-a-judge", "reproducibility", "radiology report evaluation"],
+  "related_identifiers": [
+    {"identifier": "10.1177/20552076261517076", "relation": "isSupplementTo", "scheme": "doi", "resource_type": "publication-article"}
+  ]
+}

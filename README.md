@@ -82,7 +82,7 @@ Corrections to this repository and to the originally reported figures are docume
 
 ## Citation
 
-If you use this repository, please cite the accompanying paper (citation to be added on acceptance). Authors: Jei Youn Park\*, Suji Lee\*, Youho Myong†, Yongsik Sim† (\*equal contribution; †co-corresponding).
+If you use this repository, please cite the accompanying paper (citation to be added on publication). Authors: Jei Youn Park\*, Suji Lee\*, Yongsik Sim†, Youho Myong† (\*equal contribution; †co-corresponding).
 
 ## License
 
